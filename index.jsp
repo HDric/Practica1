@@ -4,8 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Pancracio, panadería artesanal con productos frescos y de calidad.">
-    <title>Pancracio | Panadería artesanal</title>
+    <meta name="description" content="Pancracio, panadera artesanal con productos frescos y de calidad.">
+    <title>Pancracio | Panaderia artesanal</title>
     <link rel="stylesheet" href="css/estilo.css">
 </head>
 <body>
