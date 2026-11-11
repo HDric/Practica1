@@ -1,0 +1,124 @@
+@charset "UTF-8";
+:root {
+    --ink: #2f2926;
+    --muted: #6f625b;
+    --cream: #fffaf3;
+    --paper: #ffffff;
+    --terracotta: #b95d3d;
+    --terracotta-dark: #8f432c;
+    --gold: #e7b65c;
+    --line: #eadfd4;
+    --fondo:#1e293b;
+    --letra:#fff;
+    
+
+}
+main {
+    min-height: 65vh;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+
+.site-header {
+    padding: 1.2rem 0;
+    color: #fff;
+    background: var(--ink);
+}
+
+.header-content,
+.footer-content,
+.nav-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.site-nav {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: rgba(255, 250, 243, .96);
+    border-bottom: 1px solid var(--line);
+    box-shadow: 0 4px 16px rgba(47, 41, 38, .08);
+    backdrop-filter: blur(8px);
+}
+
+.nav-content {
+    justify-content: center;
+}
+
+.site-nav ul {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    gap: .25rem;
+    margin: 0;
+    padding: .45rem 0;
+    list-style: none;
+}
+
+.site-nav a {
+    position: relative;
+    display: block;
+    padding: .45rem 1rem;
+    color: var(--muted);
+    border-radius: 999px;
+    font-size: .92rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: color .2s ease, background-color .2s ease, transform .2s ease;
+}
+
+
+body {
+    margin: 0;
+    color: var(--cream);
+    background: var(--fondo);
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.two-columns,
+.contact-layout {
+    display: flex;
+    gap: 1.5rem;
+    padding-bottom: 4rem;
+}
+
+.two-columns .card:last-child {
+    flex: 1;
+}
+
+.product-grid,
+.service-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.product-card,
+.service-card {
+    flex: 1 1 240px;
+}
+
+.product-model {
+    display: block;
+    width: 100%;
+    height: 220px;
+    margin: -.5rem 0 .75rem;
+    background: #f7eee5;
+    border-radius: 6px;
+}
+
+.product-card h2,
+.service-card h2 {
+    font-size: 1.2rem;
+}
+
+.product-card strong {
+    color: var(--letra);
+}

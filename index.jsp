@@ -25,6 +25,7 @@
                 <li><a href="productos.jsp">Productos</a></li>
                 <li><a href="servicios.jsp">Servicios</a></li>
                 <li><a href="contacto.jsp">Contacto</a></li>
+                <li><a href="prueba.jsp">Prueba</a></li>
             </ul>
         </div>
     </nav>
