@@ -323,10 +323,13 @@ main {
     font-weight: 700;
 }
 
-.service-heading-image {
+.service-model {
     display: block;
-    width: min(100%, 250px);
+    width: min(100%, 560px);
+    height: min(42vh, 340px);
+    min-height: 220px;
     margin: 1rem 0;
+    background: #f7eee5;
     border-radius: 8px;
 }
 

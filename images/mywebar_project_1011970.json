@@ -1,0 +1,123 @@
+{
+  "objects": [
+    {
+      "id": -613452600,
+      "object_list_id": 8,
+      "caption_tooltip": "Color 0xffffff, Intensidad 1",
+      "transform_pos_x": 3,
+      "transform_pos_y": 3,
+      "transform_pos_z": 0,
+      "transform_rot_x": 0,
+      "transform_rot_y": 0,
+      "transform_rot_z": 0,
+      "transform_rot_w": 0,
+      "transform_scale": 1,
+      "scene_template_transform": "",
+      "vars": {
+        "Color": "0xffffff",
+        "Intensity": "1"
+      },
+      "created_at": "2026-11-04T14:58:59.000000Z",
+      "updated_at": "2026-11-04T14:58:59.000000Z",
+      "transform_scale_x": 1,
+      "transform_scale_y": 1,
+      "transform_scale_z": 1,
+      "visible": true,
+      "object_list_version_id": 529,
+      "behaviours": []
+    },
+    {
+      "id": -613452700,
+      "object_list_id": 12,
+      "caption_tooltip": "Color 0xffffff, Intensidad 1",
+      "transform_pos_x": 0,
+      "transform_pos_y": 0,
+      "transform_pos_z": 0,
+      "transform_rot_x": 0,
+      "transform_rot_y": 0,
+      "transform_rot_z": 0,
+      "transform_rot_w": 0,
+      "transform_scale": 1,
+      "scene_template_transform": "",
+      "vars": {
+        "Color": "0xffffff",
+        "Intensity": "1"
+      },
+      "created_at": "2026-11-04T14:58:59.000000Z",
+      "updated_at": "2026-11-04T14:58:59.000000Z",
+      "transform_scale_x": 1,
+      "transform_scale_y": 1,
+      "transform_scale_z": 1,
+      "visible": true,
+      "object_list_version_id": 533,
+      "behaviours": []
+    },
+    {
+      "id": -614574600,
+      "object_list_id": 2,
+      "caption_tooltip": "neco_arc_bread_1794115864636.glb",
+      "transform_pos_x": 0,
+      "transform_pos_y": 0,
+      "transform_pos_z": 0,
+      "transform_rot_x": 0,
+      "transform_rot_y": 0,
+      "transform_rot_z": 0,
+      "transform_rot_w": 0,
+      "transform_scale": 1,
+      "scene_template_transform": "",
+      "vars": {
+        "url": "https://user.cdn.mywebar.com/908276/neco_arc_bread_1794115864636.glb"
+      },
+      "created_at": "2026-11-08T05:32:13.000000Z",
+      "updated_at": "2026-11-08T05:32:13.000000Z",
+      "transform_scale_x": 1,
+      "transform_scale_y": 1,
+      "transform_scale_z": 1,
+      "visible": true,
+      "object_list_version_id": 524,
+      "behaviours": [
+        {
+          "id": 3726280,
+          "behaviour_list_id": 7,
+          "page_object_id": -614574600,
+          "source_page_object_id": -614574600,
+          "vars": {
+            "Index": "0",
+            "Loop": "1",
+            "Stop_animation_on_last_frame": "1",
+            "Delay": "0"
+          },
+          "created_at": "2026-11-08T05:32:13.000000Z",
+          "updated_at": "2026-11-08T05:32:13.000000Z"
+        },
+        {
+          "id": 3726281,
+          "behaviour_list_id": 7,
+          "page_object_id": -614574600,
+          "source_page_object_id": -614574600,
+          "vars": {
+            "Index": "0",
+            "Loop": "1",
+            "Stop_animation_on_last_frame": "1",
+            "Delay": "0"
+          },
+          "created_at": "2026-11-08T05:32:13.000000Z",
+          "updated_at": "2026-11-08T05:32:13.000000Z"
+        },
+        {
+          "id": 3726282,
+          "behaviour_list_id": 1,
+          "page_object_id": -614574600,
+          "source_page_object_id": -614574600,
+          "vars": {
+            "url": "http://localhost:8080/Practica1/",
+            "target": "_blank"
+          },
+          "created_at": "2026-11-08T05:32:13.000000Z",
+          "updated_at": "2026-11-08T05:32:57.000000Z"
+        }
+      ]
+    }
+  ],
+  "isMywebarProject": true
+}
