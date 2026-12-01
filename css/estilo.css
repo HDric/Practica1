@@ -333,6 +333,26 @@ main {
     border-radius: 8px;
 }
 
+.service-showcase {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.service-showcase .service-model {
+    flex: 1;
+    width: auto;
+}
+
+.service-art {
+    width: min(35%, 240px);
+    height: min(42vh, 340px);
+    min-height: 220px;
+    object-fit: contain;
+    background: #f7eee5;
+    border-radius: 8px;
+}
+
 /* Contact page */
 /* Columna principal que contiene el formulario de contacto. */
 .contact-form {
@@ -473,6 +493,17 @@ textarea {
     .two-columns,
     .contact-layout {
         flex-direction: column;
+    }
+
+    .service-showcase {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .service-art {
+        width: min(100%, 340px);
+        height: 220px;
+        align-self: center;
     }
 
     .home-articles {
